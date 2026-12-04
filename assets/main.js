@@ -673,7 +673,7 @@
     var ol = $("#timeline");
     D.timeline.forEach(function (t, i) {
       var li = document.createElement("li"); li.className = "tl-item reveal in";
-      li.innerHTML = '<button class="tl-btn" aria-expanded="false"><span class="tl-when">' + t.when + '</span><span class="tl-role">' + t.role + '<span class="tl-org">' + t.org + '</span></span><span class="tl-plus">+</span></button>' +
+      li.innerHTML = '<button class="tl-btn" aria-expanded="false"><span class="tl-when">' + t.when + '</span><span class="tl-role">' + t.role + '<span class="tl-org">' + (t.logo ? '<img class="tl-logo logo-dark" src="assets/' + t.logo + '-mark-dark.svg" alt=""><img class="tl-logo logo-light" src="assets/' + t.logo + '-mark.svg" alt="">' : '') + t.org + '</span></span><span class="tl-plus">+</span></button>' +
         '<div class="tl-body"><div class="tl-body-inner"><ul>' + t.details.map(function (d) { return "<li>" + d + "</li>"; }).join("") + '</ul><div class="tool-chips">' + t.tags.map(function (x) { return "<span>" + x + "</span>"; }).join("") + "</div></div></div>";
       var btn = li.querySelector(".tl-btn"), body = li.querySelector(".tl-body");
       btn.addEventListener("click", function () {

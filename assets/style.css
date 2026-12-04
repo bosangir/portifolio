@@ -362,3 +362,11 @@ input[type=range]::-moz-range-thumb { width: 14px; height: 14px; border-radius: 
   .reveal { opacity: 1; transform: none; }
   html { scroll-behavior: auto; }
 }
+
+/* Chisqor logo: white version on the dark theme, colour version on the light theme */
+.logo-light { display: none; }
+:root[data-theme="light"] .logo-light { display: inline-block; }
+:root[data-theme="light"] .logo-dark { display: none; }
+.tl-logo { width: 26px; height: auto; vertical-align: -7px; margin-right: 8px; }
+.contact-logo { display: inline-block; margin-bottom: 26px; }
+.contact-logo img { height: 74px; width: auto; }

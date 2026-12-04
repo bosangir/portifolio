@@ -71,7 +71,7 @@ window.PORTFOLIO = {
 
   timeline: [
     {
-      when: "Aug 2025 – now", role: "Co-founder & Biostatistician", org: "Chisqor Consulting Ltd",
+      when: "Aug 2025 – now", role: "Co-founder & Biostatistician", org: "Chisqor Consulting Ltd", logo: "chisqor",
       tags: ["Co-founder", "DSMB", "Clinical trials", "Training"],
       details: ["Co-founded a consultancy for biostatistics, data science, research data management and training", "Member of the Data and Safety Monitoring Board for a DNDi (Drugs for Neglected Diseases initiative) trial in the DRC", "Statistical support for clinical and public-health studies, from design and sample size to final reports", "Course development in clinical research, statistical inference and scientific communication"]
     },
